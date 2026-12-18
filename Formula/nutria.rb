@@ -1,30 +1,30 @@
 class Nutria < Formula
   desc "Programming language for predictable scripts and CLI tools"
   homepage "https://nutrialang.org/"
-  version "0.39.0"
+  version "0.40.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nutria-lang/nutriac/releases/download/v0.39.0/nutria-v0.39.0-darwin-arm64.tar.gz"
-      sha256 "23e0fd3ef093f3be9afcdf7f75bd0071ccf8b10b2595275c8d002b195da3d8e2"
+      url "https://github.com/nutria-lang/nutriac/releases/download/v0.40.0/nutria-v0.40.0-darwin-arm64.tar.gz"
+      sha256 "f960fb64fde8198ca1ba0be4c6ac530ce5c425141a74466ccb28f02e9ed960b2"
     end
 
     on_intel do
-      url "https://github.com/nutria-lang/nutriac/releases/download/v0.39.0/nutria-v0.39.0-darwin-amd64.tar.gz"
-      sha256 "82ceb3da4cc7bc889e29a9bab8501bde2e3f2c34173691bf0603984fdf0a389c"
+      url "https://github.com/nutria-lang/nutriac/releases/download/v0.40.0/nutria-v0.40.0-darwin-amd64.tar.gz"
+      sha256 "882e64d0922f63f52563ef45929bc045292ba9915f523ef5982d4a6b53e72857"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nutria-lang/nutriac/releases/download/v0.39.0/nutria-v0.39.0-linux-arm64.tar.gz"
-      sha256 "22435f004af689d4851ce4fd2af37df2a97f5bb96600fc735c57667dbabae334"
+      url "https://github.com/nutria-lang/nutriac/releases/download/v0.40.0/nutria-v0.40.0-linux-arm64.tar.gz"
+      sha256 "f185bd5eb572e2460ab314b2232e0489d92ee8f1b8a87dd3c201c9abae21dbe3"
     end
 
     on_intel do
-      url "https://github.com/nutria-lang/nutriac/releases/download/v0.39.0/nutria-v0.39.0-linux-amd64.tar.gz"
-      sha256 "d5072a9612d08708ebd4ae56fa1bd24545c71ac7cf70e430e0da78ac1428ed99"
+      url "https://github.com/nutria-lang/nutriac/releases/download/v0.40.0/nutria-v0.40.0-linux-amd64.tar.gz"
+      sha256 "080e70528d5a3441b52e8f12931e7e14d525fea12b2d8107d7fd343998b6dbb2"
     end
   end
 
