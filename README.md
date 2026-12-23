@@ -4,14 +4,12 @@ Install the [Nutria programming language](https://nutrialang.org/) on macOS or L
 (Apple Silicon/ARM64 or Intel/AMD64).
 
 ```sh
-brew tap nutria-lang/brew https://github.com/nutria-lang/brew
 brew install nutria-lang/brew/nutria
 nutria --help
 ```
 
-The explicit tap URL is needed because the repository is named `brew`, not
-`homebrew-brew`. Installing the fully qualified name limits Homebrew's trust
-to the Nutria formula instead of the whole tap.
+Homebrew adds the tap automatically. Installing the fully qualified name limits
+Homebrew's trust to the Nutria formula instead of the whole tap.
 
 To update an existing installation:
 
