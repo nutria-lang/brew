@@ -1,30 +1,30 @@
 class Nutria < Formula
   desc "Programming language for predictable scripts and CLI tools"
   homepage "https://nutrialang.org/"
-  version "0.49.0"
+  version "0.50.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/nutria-lang/nutriac/releases/download/v0.49.0/nutria-v0.49.0-darwin-arm64.tar.gz"
-      sha256 "d90374a446e073a193a59a4eb5395a11c15f31bc2336d9de01428520216254ea"
+      url "https://github.com/nutria-lang/nutriac/releases/download/v0.50.0/nutria-v0.50.0-darwin-arm64.tar.gz"
+      sha256 "8735ff58e5cd001dbd304c53a748fc17e3b8f7a711ba1e21ef996230b9237896"
     end
 
     on_intel do
-      url "https://github.com/nutria-lang/nutriac/releases/download/v0.49.0/nutria-v0.49.0-darwin-amd64.tar.gz"
-      sha256 "f9be0ccf2dc55303722ab8db1096427f1106d65e898e90aaa555b583e493d5a7"
+      url "https://github.com/nutria-lang/nutriac/releases/download/v0.50.0/nutria-v0.50.0-darwin-amd64.tar.gz"
+      sha256 "e75a8d924e8e3145dcb46934f54a1914ea53c3d437ac0cccbfea74c7152579eb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nutria-lang/nutriac/releases/download/v0.49.0/nutria-v0.49.0-linux-arm64.tar.gz"
-      sha256 "661fca4431a6e1eb6cdeb2d7ad8903bb4171734d8714845a5ddd6a0705c84310"
+      url "https://github.com/nutria-lang/nutriac/releases/download/v0.50.0/nutria-v0.50.0-linux-arm64.tar.gz"
+      sha256 "0f04b94cb99f03b75e1e49e9d7c470f1f6f868da138833aae2ae21bbf5b41716"
     end
 
     on_intel do
-      url "https://github.com/nutria-lang/nutriac/releases/download/v0.49.0/nutria-v0.49.0-linux-amd64.tar.gz"
-      sha256 "6c2cfb50741aed5294c0d282d98e1b9669666194a3c1611eb221060b7fb46cdd"
+      url "https://github.com/nutria-lang/nutriac/releases/download/v0.50.0/nutria-v0.50.0-linux-amd64.tar.gz"
+      sha256 "400e274f0a2534115963bce8507e0b3136773f3b061df30af475acd52d919e01"
     end
   end
 
@@ -34,6 +34,7 @@ class Nutria < Formula
   end
 
   test do
+    assert_equal "nutria v#{version}\n", shell_output("#{bin}/nutria --version")
     (testpath/"hello.nutria").write <<~NUTRIA
       pkg main
 
